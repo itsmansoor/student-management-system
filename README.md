@@ -2,6 +2,7 @@
 
 A full-stack web application built with **FastAPI**, **React**, and **MySQL** that performs complete CRUD (Create, Read, Update, Delete) operations.
 
+# Visit Site https://itsmansoor.github.io/student-management-system/
 ---
 
 ## 📌 Live Features
